@@ -91,4 +91,4 @@ Used DAOStarFinder for extracting sources in each band.
 For a complete list, refer to the thesis document.
 ## License
 This project is licensed under the MIT License - see the LICENSE file for details.
-Contact: For questions, reach out via GitHub issues or email (anup.karekar@example.com).
+Contact: For questions, reach out via GitHub issues or email (karekaranup8@gmail.com).
